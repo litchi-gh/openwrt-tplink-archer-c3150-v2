@@ -1,0 +1,14 @@
+/input/*
+!/input/README.md
+/out/
+*.bin
+*.img
+*.trx
+*.lzma
+*.squashfs
+*.tar
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

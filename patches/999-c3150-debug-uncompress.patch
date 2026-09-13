@@ -1,0 +1,19 @@
+From: c3150-porting-notes
+Subject: [RFC] ARM: allow decompressor debug for the C3150 diagnostic kernel
+
+The upstream DEBUG_UNCOMPRESS option is deliberately unavailable to generic
+multiplatform kernels. This RAM-only diagnostic build selects one known
+BCM47094 board and the already configured BCM5301X UART, so allow the option
+for ARCH_BCM_5301X while retaining the upstream restriction elsewhere.
+
+--- a/arch/arm/Kconfig.debug
++++ b/arch/arm/Kconfig.debug
+@@ -1918,7 +1918,7 @@ config DEBUG_UART_8250_PALMCHIP
+ 
+ config DEBUG_UNCOMPRESS
+ 	bool "Enable decompressor debugging via DEBUG_LL output"
+-	depends on !ARCH_MULTIPLATFORM
++	depends on ARCH_BCM_5301X || !ARCH_MULTIPLATFORM
+ 	depends on !(ARCH_FOOTBRIDGE || ARCH_RPC || ARCH_SA1100)
+ 	depends on DEBUG_LL && !DEBUG_OMAP2PLUS_UART && \
+ 		(!DEBUG_TEGRA_UART || !ZBOOT_ROM) && \

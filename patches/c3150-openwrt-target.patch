@@ -1,0 +1,55 @@
+From: c3150-porting-notes
+Subject: [RFC] bcm53xx: add RAM-boot-only TP-Link Archer C3150 V2 image
+
+This target emits only an uncompressed ARM zImage with an appended DTB and
+an embedded initramfs. It intentionally has no flash image recipe.
+
+--- a/target/linux/bcm53xx/image/Makefile
++++ b/target/linux/bcm53xx/image/Makefile
+@@ -564,4 +564,17 @@ define Device/tplink_archer-c9-v1
+ endef
+ #TARGET_DEVICES += tplink_archer-c9-v1
+ 
++define Device/tplink_archer-c3150-v2
++  DEVICE_VENDOR := TP-Link
++  DEVICE_MODEL := Archer C3150
++  DEVICE_VARIANT := v2 (RAM boot experiment)
++  DEVICE_DTS := bcm47094-tplink-archer-c3150-v2
++  DEVICE_PACKAGES := luci uhttpd rpcd-mod-luci ethtool tcpdump-mini
++  IMAGES :=
++  KERNEL :=
++  KERNEL_INITRAMFS_SUFFIX := .bin
++  KERNEL_INITRAMFS := kernel-bin | append-dtb
++endef
++TARGET_DEVICES += tplink_archer-c3150-v2
++
+ $(eval $(call BuildImage))
+
+--- a/target/linux/bcm53xx/base-files/etc/board.d/02_network
++++ b/target/linux/bcm53xx/base-files/etc/board.d/02_network
+@@ -41,6 +41,9 @@ bcm53xx_setup_interfaces()
+ 	phicomm,k3)
+ 		ucidef_set_interfaces_lan_wan "lan1 lan2 lan3" "wan"
+ 		;;
++	tplink,archer-c3150-v2)
++		ucidef_set_interfaces_lan_wan "lan1 lan2 lan3 lan4" "wan"
++		;;
+ 	*)
+ 		ucidef_set_interfaces_lan_wan "lan1 lan2 lan3 lan4" "wan"
+ 		;;
+
+--- /dev/null
++++ b/target/linux/bcm53xx/base-files/etc/uci-defaults/99-c3150-lan-ip
+@@ -0,0 +1,12 @@
++#!/bin/sh
++
++. /lib/functions.sh
++. /lib/functions/system.sh
++
++[ "$(board_name)" = "tplink,archer-c3150-v2" ] || exit 0
++
++uci -q set network.lan.proto='static'
++uci -q set network.lan.ipaddr='192.168.0.1'
++uci -q set network.lan.netmask='255.255.255.0'
++uci -q commit network
++exit 0
