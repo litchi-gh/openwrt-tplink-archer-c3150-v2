@@ -1,5 +1,7 @@
 # Per-device build
 
+Japanese version: [BUILD.ja.md](BUILD.ja.md)
+
 ## Requirements
 
 - x86-64 Linux; Ubuntu under WSL2 was used for the verified build;

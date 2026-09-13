@@ -1,5 +1,7 @@
 # Contributing
 
+Japanese version: [CONTRIBUTING.ja.md](CONTRIBUTING.ja.md)
+
 Please open an issue before changing flash layout, memory layout, USB power
 GPIOs, switch ports, radio board data or the kernel wrapper. Include the exact
 hardware version, region, OpenWrt commit, build log, artifact hashes and serial

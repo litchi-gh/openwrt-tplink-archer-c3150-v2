@@ -1,5 +1,6 @@
 /input/*
 !/input/README.md
+!/input/README.ja.md
 /out/
 *.bin
 *.img

@@ -1,5 +1,7 @@
 # GitHub publishing checklist
 
+Japanese version: [PUBLISHING.ja.md](PUBLISHING.ja.md)
+
 ## Repository settings
 
 Published repository: [`litchi-gh/openwrt-tplink-archer-c3150-v2`](https://github.com/litchi-gh/openwrt-tplink-archer-c3150-v2).
@@ -25,7 +27,8 @@ Inspect every file reported by:
 git ls-files
 ```
 
-There must be no files from `input/` except `input/README.md`, no `out/`, no
+There must be no files from `input/` except `input/README.md` and
+`input/README.ja.md`, no `out/`, no
 firmware image, no full flash dump, no NVRAM, no calibration data, no build
 log and no configuration backup.
 

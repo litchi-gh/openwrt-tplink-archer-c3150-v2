@@ -1,5 +1,7 @@
 # Staged installation
 
+Japanese version: [INSTALL.ja.md](INSTALL.ja.md)
+
 This procedure erases the existing rootfs and JFFS2 overlay. Save configuration
 and verify recovery files first. Commands and filenames below use the generated
 names in `out/`; shorter TFTP aliases may be used if their SHA-256 remains the

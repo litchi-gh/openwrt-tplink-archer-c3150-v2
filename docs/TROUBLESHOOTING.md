@@ -1,5 +1,7 @@
 # Troubleshooting
 
+Japanese version: [TROUBLESHOOTING.ja.md](TROUBLESHOOTING.ja.md)
+
 ## TFTP reads zero bytes
 
 Bind the TFTP server to the wired adapter at `192.168.0.2/24`. Confirm the file

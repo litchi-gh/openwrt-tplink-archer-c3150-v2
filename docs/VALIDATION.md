@@ -1,5 +1,7 @@
 # Hardware validation record
 
+Japanese version: [VALIDATION.ja.md](VALIDATION.ja.md)
+
 The following results were observed on one physical TP-Link Archer C3150 V2.
 They establish the current scope of the port; they are not a claim about every
 regional or hardware revision.

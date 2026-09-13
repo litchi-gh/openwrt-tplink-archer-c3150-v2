@@ -1,5 +1,7 @@
 # Recovery
 
+Japanese version: [RECOVERY.ja.md](RECOVERY.ja.md)
+
 Keep the full original 32 MiB flash dump offline. The build also derives two
 convenience recovery files from that same router:
 

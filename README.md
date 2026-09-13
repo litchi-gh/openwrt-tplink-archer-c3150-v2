@@ -43,13 +43,15 @@ NVRAM, calibration data, generated firmware images or passwords.
 
 ## Documentation
 
-- [Build the per-device image](docs/BUILD.md)
-- [Serial console and device-data acquisition](docs/SERIAL.md)
-- [Staged installation](docs/INSTALL.md)
-- [Recovery](docs/RECOVERY.md)
-- [Hardware validation record](docs/VALIDATION.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
-- [GitHub publishing checklist](docs/PUBLISHING.md)
+- Build the per-device image: [English](docs/BUILD.md) / [日本語](docs/BUILD.ja.md)
+- Serial console and device-data acquisition: [English](docs/SERIAL.md) / [日本語](docs/SERIAL.ja.md)
+- Staged installation: [English](docs/INSTALL.md) / [日本語](docs/INSTALL.ja.md)
+- Recovery: [English](docs/RECOVERY.md) / [日本語](docs/RECOVERY.ja.md)
+- Hardware validation record: [English](docs/VALIDATION.md) / [日本語](docs/VALIDATION.ja.md)
+- Troubleshooting: [English](docs/TROUBLESHOOTING.md) / [日本語](docs/TROUBLESHOOTING.ja.md)
+- GitHub publishing checklist: [English](docs/PUBLISHING.md) / [日本語](docs/PUBLISHING.ja.md)
+- Contributing: [English](CONTRIBUTING.md) / [日本語](CONTRIBUTING.ja.md)
+- Security and private device data: [English](SECURITY.md) / [日本語](SECURITY.ja.md)
 
 ## Source baseline
 

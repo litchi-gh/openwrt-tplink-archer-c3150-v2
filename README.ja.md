@@ -1,5 +1,7 @@
 # TP-Link Archer C3150 V2向け実験的OpenWrtポート
 
+English version: [README.md](README.md)
+
 このリポジトリは、TP-Link Archer C3150 V2（BCM47094、RAM 256 MiB、
 SPI-NOR 32 MiB）でOpenWrtを動かすためのソースパッチ、個体別ビルド
 ツール、導入・復旧手順をまとめたものです。
@@ -31,12 +33,25 @@ radio-macs.txt     純正ファームウェアで確認した2つの無線MACア
 
 Broadcom NVRAM内の`macaddr`はテンプレート値の場合があるため、その値から
 推測しません。純正ファームウェア動作中に表示された2つの物理無線MACを
-`radio-macs.txt`へ明示します。書式は`input/README.md`にあります。
+`radio-macs.txt`へ明示します。書式は
+[`input/README.ja.md`](input/README.ja.md)にあります。
 
-ビルド方法は[docs/BUILD.md](docs/BUILD.md)、段階的な導入方法は
-[docs/INSTALL.md](docs/INSTALL.md)、復旧方法は
-[docs/RECOVERY.md](docs/RECOVERY.md)、実機で確認したJ4配線と個体データの
+ビルド方法は[docs/BUILD.ja.md](docs/BUILD.ja.md)、段階的な導入方法は
+[docs/INSTALL.ja.md](docs/INSTALL.ja.md)、復旧方法は
+[docs/RECOVERY.ja.md](docs/RECOVERY.ja.md)、実機で確認したJ4配線と個体データの
 取得方法は[docs/SERIAL.ja.md](docs/SERIAL.ja.md)を参照してください。
+
+すべての手順書には日本語版があります。
+
+- [個体別イメージのビルド](docs/BUILD.ja.md)
+- [シリアル接続と個体データの取得](docs/SERIAL.ja.md)
+- [段階的インストール](docs/INSTALL.ja.md)
+- [復旧](docs/RECOVERY.ja.md)
+- [実機検証記録](docs/VALIDATION.ja.md)
+- [トラブルシューティング](docs/TROUBLESHOOTING.ja.md)
+- [GitHub公開チェックリスト](docs/PUBLISHING.ja.md)
+- [コントリビューション](CONTRIBUTING.ja.md)
+- [セキュリティと個体固有データ](SECURITY.ja.md)
 
 ## 解析で確認したJ4シリアル接続
 

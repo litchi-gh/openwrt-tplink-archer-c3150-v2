@@ -1,5 +1,7 @@
 # Security and private device data
 
+Japanese version: [SECURITY.ja.md](SECURITY.ja.md)
+
 Do not report security issues with private router dumps attached to a public
 issue. NVRAM, calibration, configuration backups and generated rootfs images
 can contain unique device data. Remove passwords, keys, SSIDs, public IP

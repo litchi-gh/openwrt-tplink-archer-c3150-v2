@@ -1,5 +1,7 @@
 # Local device inputs
 
+Japanese version: [README.ja.md](README.ja.md)
+
 Place the following files here. They must come from the exact router being
 converted and are deliberately excluded from Git.
 
